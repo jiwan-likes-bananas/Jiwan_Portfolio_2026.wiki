@@ -8,5 +8,8 @@ It will also be publicly available so any potential employers can stumble across
 For this project I will only be making it for my year 11 projects, and will begin with just a single project before extending it.
 
 ## End users
-Made for Employers
+My website is there to tell other about my projects and me.
 
+- Navigation bar
+ - Home
+ - Projects
