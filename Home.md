@@ -13,3 +13,6 @@ My website is there to tell other about my projects and me.
 - Navigation bar
  - Home
  - Projects
+
+- Relevant implications
+i will try to find the root of the problem anf fix that
