@@ -10,9 +10,11 @@ For this project I will only be making it for my year 11 projects, and will begi
 ## End users
 My website is there to tell other about my projects and me.
 
-- Navigation bar
+## Navigation bar
  - Home
  - Projects
 
-- Relevant implications
-i will try to find the root of the problem anf fix that
+## Relevant implications
+i will try to find the root of the problem anf fix that.
+
+## Requirments and Specs
